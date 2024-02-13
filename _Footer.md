@@ -1,1 +1,1 @@
-GG
+Footer Sample Text
